@@ -4,140 +4,152 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Mobile Auto Detailing</title>
+<title>Mobile auto detailing</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#0b0f0e; --panel:#121917; --line:#22302c; --text:#e9efec; --mute:#93a39d;
-  --acc:#c8f04a; --acc-ink:#101a00; --chrome:linear-gradient(120deg,#f4f7f5,#9fb0aa 45%,#f4f7f5 60%,#7d8f89);
-  --disp:"Barlow Condensed",Impact,sans-serif; --body:Inter,system-ui,sans-serif;
-  --pad:clamp(1.25rem,4vw,4rem);
+  --film:#8c8473; --film-ink:#3d382e; --paint:#1b49c9; --paint-deep:#12338f;
+  --suds:#f6f8fa; --asphalt:#1b2026; --cloth:#f0be2c; --rule:#d4dae0; --soft:#59636e;
+  --pad:clamp(1.25rem,5vw,4.5rem); --x:8%;
 }
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{background:var(--ink);color:var(--text);font-family:var(--body);line-height:1.55;padding-bottom:4.5rem}
+body{background:var(--suds);color:var(--asphalt);font:400 1.0625rem/1.55 "Bricolage Grotesque",system-ui,sans-serif;padding-bottom:4.25rem}
 a{color:inherit}
-h1,h2,h3{font-family:var(--disp);text-transform:uppercase;line-height:.95;letter-spacing:.01em}
-.preview{background:var(--acc);color:var(--acc-ink);font-size:.85rem;font-weight:600;text-align:center;padding:.55rem 1rem}
-header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem var(--pad);border-bottom:1px solid var(--line)}
-.brand{font-family:var(--disp);font-weight:800;font-size:1.35rem;text-transform:uppercase}
-.call{background:var(--acc);color:var(--acc-ink);font-weight:600;text-decoration:none;padding:.7rem 1.1rem;border-radius:999px;white-space:nowrap;transition:transform .15s}
-.call:hover,.call:focus-visible{transform:translateY(-2px)}
-.hero{padding:clamp(3rem,9vw,7rem) var(--pad) clamp(2.5rem,6vw,5rem);position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:auto -10% -55% 30%;height:120%;background:radial-gradient(closest-side,rgba(200,240,74,.16),transparent);pointer-events:none}
-.kicker{color:var(--acc);font-weight:600;font-size:.9rem;letter-spacing:.14em;text-transform:uppercase}
-h1{font-size:clamp(3rem,9.5vw,6.8rem);font-weight:800;margin:.6rem 0 1.2rem;max-width:11ch}
-h1 em{font-style:normal;background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lede{max-width:46ch;color:var(--mute);font-size:1.1rem}
-.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem;align-items:center}
-.ghost{border:1px solid var(--line);padding:.7rem 1.1rem;border-radius:999px;text-decoration:none;font-weight:500}
-.ghost:hover{border-color:var(--acc)}
-.proof{display:flex;flex-wrap:wrap;gap:2.5rem;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line)}
-.proof b{display:block;font-family:var(--disp);font-size:2.4rem;line-height:1}
-.proof div>span{color:var(--mute);font-size:.85rem}
-section{padding:clamp(3rem,7vw,6rem) var(--pad)}
-h2{font-size:clamp(2.2rem,6vw,4.2rem);font-weight:800;margin-bottom:2rem}
-.ba{position:relative;max-width:980px;aspect-ratio:16/8;border-radius:18px;overflow:hidden;border:1px solid var(--line);--x:50%}
-.ba div{position:absolute;inset:0;display:grid;place-items:end start;padding:1.2rem;font-family:var(--disp);font-size:1.4rem;text-transform:uppercase}
-.before{background:repeating-linear-gradient(115deg,#3a3630 0 14px,#2f2c27 14px 30px),#35312c;filter:saturate(.5)}
-.after{background:linear-gradient(115deg,#0e1614 0,#1d2c27 38%,#dfe9e4 49%,#1d2c27 56%,#0b100f 100%);clip-path:inset(0 0 0 var(--x));place-items:end end!important}
-.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
-.ba i{position:absolute;top:0;bottom:0;left:var(--x);width:3px;background:var(--acc);pointer-events:none}
-.note{color:var(--mute);font-size:.85rem;margin-top:.8rem}
-.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
-.pack{background:var(--panel);padding:2rem 1.6rem;display:flex;flex-direction:column;gap:.9rem}
-.pack.top{background:#18231f;box-shadow:inset 0 3px 0 var(--acc)}
-.pack h3{font-size:1.9rem}
-.price{font-family:var(--disp);font-size:3.2rem;font-weight:800;line-height:1}
-.price small{font-size:1rem;color:var(--mute);font-family:var(--body);font-weight:400}
-.pack ul{list-style:none;padding:0;color:var(--mute);font-size:.95rem;display:grid;gap:.4rem;flex:1}
-.pack li::before{content:"— ";color:var(--acc)}
-.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:3rem;align-items:start}
-.quotes{display:grid;gap:1.4rem}
-blockquote{border-left:3px solid var(--acc);padding-left:1.1rem;font-size:1.05rem}
-blockquote cite{display:block;color:var(--mute);font-size:.85rem;font-style:normal;margin-top:.4rem}
-form{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:1.6rem;display:grid;gap:.9rem}
-label{font-size:.85rem;color:var(--mute);display:grid;gap:.35rem}
-input,select{background:var(--ink);border:1px solid var(--line);color:var(--text);padding:.8rem;border-radius:10px;font:inherit}
-input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
-button{background:var(--acc);color:var(--acc-ink);border:0;font:600 1rem var(--body);padding:.95rem;border-radius:999px;cursor:pointer}
-#ok{color:var(--acc);font-weight:600;min-height:1.4em}
-footer{padding:2rem var(--pad);border-top:1px solid var(--line);color:var(--mute);font-size:.85rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
-.bar{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--panel);border-top:1px solid var(--line)}
-.bar a{flex:1;text-align:center;padding:1rem;text-decoration:none;font-weight:600}
-.bar a:first-child{background:var(--acc);color:var(--acc-ink)}
-@media (min-width:760px){.bar{display:none}body{padding-bottom:0}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.call{transition:none}}
+:focus-visible{outline:3px solid var(--asphalt);outline-offset:3px}
+h1,h2{font-weight:800;line-height:1;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,5vw,3.25rem);margin-bottom:1.75rem}
+.btn{display:inline-block;background:var(--cloth);color:var(--asphalt);font-weight:600;text-decoration:none;padding:.85rem 1.4rem;border-radius:6px;border:0;font-size:1rem;font-family:inherit;cursor:pointer}
+.btn:hover{background:#ffd04a}
+.plain{font-weight:600;text-underline-offset:.25em}
+
+.notice{background:var(--asphalt);color:var(--suds);font-size:.875rem;padding:.55rem var(--pad)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem var(--pad);background:var(--suds)}
+.name{font-weight:800;font-size:1.2rem;letter-spacing:-.01em}
+
+/* Hero: one panel, two finishes. The clean finish is clipped to the wipe position. */
+.panel{position:relative;overflow:hidden}
+.finish{padding:clamp(3rem,10vw,7.5rem) var(--pad) clamp(5.5rem,10vw,7.5rem);min-height:min(78vh,720px);display:flex;flex-direction:column;justify-content:center}
+.finish h1{font-size:clamp(2.9rem,9.5vw,7rem);max-width:12ch}
+.finish p{max-width:38ch;margin:1.4rem 0 2rem;font-size:1.15rem}
+.dirty{background:
+  radial-gradient(ellipse 5px 3px at 22% 31%,rgba(61,56,46,.38),transparent 70%) 0 0/131px 97px,
+  radial-gradient(circle 2px at 71% 64%,rgba(61,56,46,.3),transparent 70%) 13px 29px/89px 149px,
+  radial-gradient(ellipse 9px 4px at 48% 12%,rgba(61,56,46,.2),transparent 70%) 41px 7px/211px 173px,
+  radial-gradient(circle 1.5px at 9% 83%,rgba(240,235,220,.35),transparent 70%) 5px 17px/67px 113px,
+  linear-gradient(97deg,transparent 0 30%,rgba(61,56,46,.14) 38%,transparent 47% 68%,rgba(61,56,46,.1) 76%,transparent 84%),
+  linear-gradient(170deg,#9a9282,var(--film) 55%,#7a7263);
+  color:var(--film-ink)}
+.clean{position:absolute;inset:0;pointer-events:none;color:#fff;
+  background:linear-gradient(112deg,var(--paint-deep) 0,var(--paint) 34%,#5f86ee 47%,var(--paint) 58%,var(--paint-deep) 100%);
+  clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.edge{position:absolute;top:0;bottom:0;left:var(--x);width:10px;margin-left:-5px;background:var(--cloth);pointer-events:none;box-shadow:0 0 0 1px rgba(27,32,38,.25)}
+.wipe{position:absolute;left:var(--pad);right:var(--pad);bottom:1.5rem;display:flex;align-items:center;gap:1rem;color:#fff;font-size:.95rem;font-weight:600;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.wipe input{flex:1;appearance:none;-webkit-appearance:none;height:6px;border-radius:3px;background:rgba(255,255,255,.55)}
+.wipe input::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:30px;border-radius:5px;background:var(--cloth);border:2px solid var(--asphalt);cursor:ew-resize}
+.wipe input::-moz-range-thumb{width:44px;height:30px;border-radius:5px;background:var(--cloth);border:2px solid var(--asphalt);cursor:ew-resize}
+
+.block{padding:clamp(3rem,8vw,6rem) var(--pad)}
+.rated{font-size:clamp(1.3rem,3vw,1.9rem);font-weight:600;max-width:30ch;line-height:1.25}
+.rated + p{color:var(--soft);margin-top:.6rem;max-width:52ch}
+
+.menu{list-style:none;padding:0;max-width:60rem;border-top:2px solid var(--asphalt)}
+.menu li{display:grid;grid-template-columns:1fr auto;gap:.25rem 1.5rem;padding:1.4rem 0;border-bottom:1px solid var(--rule)}
+.menu h3{font-size:1.5rem;font-weight:800;display:flex;align-items:baseline;gap:.75rem}
+.menu h3::after{content:"";flex:1;border-bottom:2px dotted var(--rule);transform:translateY(-.25em)}
+.menu .price{font-size:1.5rem;font-weight:800;font-variant-numeric:tabular-nums}
+.menu p{grid-column:1;color:var(--soft);max-width:56ch}
+.menu .most{color:var(--paint);font-weight:600;font-size:.95rem}
+.menu a{grid-column:2;grid-row:2;align-self:start;justify-self:end}
+
+.book{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(2rem,6vw,5rem);background:#fff;border-top:1px solid var(--rule)}
+.said{display:grid;gap:1.5rem;align-content:start}
+.said blockquote{font-size:1.2rem;line-height:1.4;max-width:34ch}
+.said cite{display:block;font-style:normal;color:var(--soft);font-size:.9rem;margin-top:.35rem}
+form{display:grid;gap:1rem;align-content:start}
+label{display:grid;gap:.35rem;font-weight:600;font-size:.95rem}
+input:not([type=range]),select{font:inherit;padding:.8rem;border:1.5px solid var(--asphalt);border-radius:6px;background:var(--suds);color:inherit}
+#sent{min-height:1.5em;font-weight:600;color:var(--paint)}
+
+footer{padding:1.75rem var(--pad);border-top:1px solid var(--rule);color:var(--soft);font-size:.9rem}
+.dock{position:fixed;inset:auto 0 0 0;display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--asphalt)}
+.dock a{padding:1rem;text-align:center;font-weight:600;text-decoration:none;background:var(--suds)}
+.dock a:first-child{background:var(--cloth)}
+@media (min-width:760px){.dock{display:none}body{padding-bottom:0}}
+@media (max-width:520px){.menu li{grid-template-columns:1fr}.menu a{grid-column:1;grid-row:auto;justify-self:start}.menu .price{grid-row:2}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="preview" id="preview">Preview site built for <span data-n>your business</span>. Sample prices, photos and reviews — yours go here.</div>
-<header>
-  <div class="brand" data-n>Your Detailing</div>
-  <a class="call" data-tel href="#book">Call <span data-p>now</span></a>
+<p class="notice" id="notice">Preview made for <span data-n>your business</span>. Prices, photos and reviews are samples until yours go in.</p>
+<header class="top">
+  <span class="name" data-n>Your detailing</span>
+  <a class="plain" data-tel href="#book">Call <span data-p></span></a>
 </header>
 <main>
-<section class="hero" aria-labelledby="h">
-  <p class="kicker">Mobile detailing · <span data-c>Your city</span></p>
-  <h1 id="h">We come to you. It leaves <em>like new.</em></h1>
-  <p class="lede">We bring water, power and pro-grade products to your driveway or office. Book in under a minute.</p>
-  <div class="cta-row">
-    <a class="call" href="#book">Book a detail</a>
-    <a class="ghost" href="#packages">See packages</a>
+<section class="panel" aria-labelledby="h">
+  <div class="finish dirty">
+    <h1 id="h">Your car, detailed in your driveway.</h1>
+    <p>We bring the water, power and products to you<span data-in></span>. You hand over the keys and get on with your day.</p>
+    <div><a class="btn" href="#book">Book a detail</a></div>
   </div>
-  <div class="proof">
-    <div><b><span data-r>5.0</span> ★</b><span>Google rating</span></div>
-    <div><b>100%</b><span>Mobile — we come to you</span></div>
-    <div><b>Same week</b><span>Appointments available</span></div>
+  <div class="finish clean" aria-hidden="true">
+    <h1>Your car, detailed in your driveway.</h1>
+    <p>We bring the water, power and products to you<span data-in></span>. You hand over the keys and get on with your day.</p>
+    <div><span class="btn">Book a detail</span></div>
   </div>
+  <span class="edge"></span>
+  <label class="wipe">Drag to wipe<input id="wipe" type="range" min="0" max="100" value="8"></label>
 </section>
-<section aria-labelledby="w">
-  <h2 id="w">Drag to see the difference</h2>
-  <div class="ba" id="ba">
-    <div class="before">Before</div><div class="after">After</div><i></i>
-    <input type="range" min="0" max="100" value="50" aria-label="Before and after slider">
-  </div>
-  <p class="note">Your real before/after photos go here.</p>
+
+<section class="block">
+  <p class="rated">Rated <span data-r>5.0</span> out of 5 on Google by customers<span data-in></span>.</p>
+  <p>Your real before-and-after photos replace the panel above.</p>
 </section>
-<section id="packages" aria-labelledby="p">
-  <h2 id="p">Packages</h2>
-  <div class="packs">
-    <article class="pack"><h3>Express</h3><p class="price">$89<small> / sedan</small></p><ul><li>Hand wash and dry</li><li>Wheels and tires</li><li>Interior vacuum</li><li>Windows inside and out</li></ul><a class="ghost" href="#book">Book Express</a></article>
-    <article class="pack top"><h3>Full Detail</h3><p class="price">$189<small> / sedan</small></p><ul><li>Everything in Express</li><li>Seats and carpets shampooed</li><li>Leather cleaned and conditioned</li><li>Paint sealant, 3-month protection</li></ul><a class="call" href="#book">Book Full Detail</a></article>
-    <article class="pack"><h3>Ceramic</h3><p class="price">$549<small> / from</small></p><ul><li>Paint decontamination</li><li>One-step polish</li><li>Ceramic coating, 2+ years</li><li>Wheels and glass coated</li></ul><a class="ghost" href="#book">Get a quote</a></article>
-  </div>
+
+<section class="block" id="packages" aria-labelledby="pk" style="padding-top:0">
+  <h2 id="pk">What we do and what it costs</h2>
+  <ul class="menu">
+    <li><h3>Express wash</h3><span class="price">$89</span><p>Hand wash and dry, wheels and tires, interior vacuum, windows inside and out. About an hour.</p><a class="plain" href="#book">Book express</a></li>
+    <li><h3>Full detail</h3><span class="price">$189</span><p><span class="most">Most booked.</span> Everything in express, plus shampooed seats and carpets, conditioned leather and a paint sealant that lasts three months.</p><a class="plain" href="#book">Book full detail</a></li>
+    <li><h3>Ceramic coating</h3><span class="price">from $549</span><p>Paint decontaminated and polished, then coated. Water beads off for two years or more.</p><a class="plain" href="#book">Ask for a quote</a></li>
+  </ul>
 </section>
-<section class="split" id="book" aria-labelledby="b">
-  <div>
-    <h2 id="b">Book in a minute</h2>
-    <div class="quotes">
-      <blockquote>Showed up on time and my truck looks better than the day I bought it.<cite>Sample review — your Google reviews show here</cite></blockquote>
-      <blockquote>Booked online at lunch, car was done before I left work.<cite>Sample review</cite></blockquote>
-    </div>
+
+<section class="block book" id="book" aria-labelledby="bk">
+  <div class="said">
+    <h2 id="bk">Pick a day</h2>
+    <blockquote>Showed up on time and my truck looks better than the day I bought it.<cite>Sample review. Your Google reviews show here.</cite></blockquote>
+    <blockquote>Booked at lunch and the car was done before I left work.<cite>Sample review</cite></blockquote>
   </div>
   <form id="f">
-    <label>Name<input required autocomplete="name"></label>
-    <label>Phone<input required type="tel" autocomplete="tel"></label>
-    <label>Package<select><option>Express</option><option>Full Detail</option><option>Ceramic</option></select></label>
-    <label>Preferred day<input type="date"></label>
-    <button>Request appointment</button>
-    <p id="ok" role="status"></p>
+    <label>Your name<input required autocomplete="name"></label>
+    <label>Phone number<input required type="tel" autocomplete="tel"></label>
+    <label>Service<select><option>Express wash</option><option selected>Full detail</option><option>Ceramic coating</option></select></label>
+    <label>Day you'd like<input type="date"></label>
+    <button class="btn">Request this day</button>
+    <p id="sent" role="status"></p>
   </form>
 </section>
 </main>
-<footer><span><span data-n>Your Detailing</span> · Serving <span data-c>your area</span></span><span data-p></span></footer>
-<nav class="bar" aria-label="Quick actions"><a data-tel href="#book">Call</a><a href="#book">Book online</a></nav>
+<footer><span data-n>Your detailing</span><span data-in></span>. <span data-p></span></footer>
+<nav class="dock" aria-label="Contact"><a data-tel href="#book">Call</a><a href="#book">Book a detail</a></nav>
 <script>
-const q=new URLSearchParams(location.search), clean=s=>(s||'').replace(/[<>]/g,'').slice(0,80);
-const n=clean(q.get('n')), c=clean(q.get('c')), p=clean(q.get('p')), r=clean(q.get('r'));
-const set=(k,v)=>v&&document.querySelectorAll('[data-'+k+']').forEach(e=>e.textContent=v);
-set('n',n); set('c',c); set('p',p); set('r',r);
-if(n) document.title=n+(c?' — Mobile Detailing in '+c:'');
-if(p) document.querySelectorAll('[data-tel]').forEach(a=>a.href='tel:'+p.replace(/[^\d+]/g,''));
-if(!n) document.getElementById('preview').textContent='Demo site — sample prices, photos and reviews.';
-const ba=document.getElementById('ba'); ba.querySelector('input').addEventListener('input',e=>ba.style.setProperty('--x',e.target.value+'%'));
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').textContent='Demo only — on the live site this texts you the booking instantly.';});
+const q=new URLSearchParams(location.search), safe=s=>(s||'').replace(/[<>]/g,'').slice(0,80);
+const v={n:safe(q.get('n')),c:safe(q.get('c')),p:safe(q.get('p')),r:safe(q.get('r'))};
+const fill=(k,t)=>t&&document.querySelectorAll('[data-'+k+']').forEach(e=>e.textContent=t);
+fill('n',v.n); fill('p',v.p); fill('r',v.r); if(v.c) fill('in',' in '+v.c);
+if(v.n) document.title=v.n+(v.c?', mobile detailing in '+v.c:'');
+else document.getElementById('notice').textContent='Demo site. Prices, photos and reviews are samples.';
+if(v.p) document.querySelectorAll('[data-tel]').forEach(a=>a.href='tel:'+v.p.replace(/[^\d+]/g,''));
+const root=document.documentElement, wipe=document.getElementById('wipe');
+const setX=n=>{root.style.setProperty('--x',n+'%');wipe.value=n};
+wipe.addEventListener('input',e=>{touched=true;setX(e.target.value)});
+let touched=false;
+if(matchMedia('(prefers-reduced-motion:reduce)').matches) setX(60);
+else{const t0=performance.now()+350;(function step(t){if(touched)return;const k=Math.min(Math.max((t-t0)/1100,0),1),e=1-Math.pow(1-k,3);setX(8+52*e);if(k<1)requestAnimationFrame(step)})(performance.now())}
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('sent').textContent='Request sent. This is a demo, so nothing was booked. On the live site this texts the owner right away.'});
 </script>
 </body>
 </html>
