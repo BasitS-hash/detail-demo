@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mobile Auto Detailing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b0f0e; --panel:#121917; --line:#22302c; --text:#e9efec; --mute:#93a39d;
+  --acc:#c8f04a; --acc-ink:#101a00; --chrome:linear-gradient(120deg,#f4f7f5,#9fb0aa 45%,#f4f7f5 60%,#7d8f89);
+  --disp:"Barlow Condensed",Impact,sans-serif; --body:Inter,system-ui,sans-serif;
+  --pad:clamp(1.25rem,4vw,4rem);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--text);font-family:var(--body);line-height:1.55;padding-bottom:4.5rem}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);text-transform:uppercase;line-height:.95;letter-spacing:.01em}
+.preview{background:var(--acc);color:var(--acc-ink);font-size:.85rem;font-weight:600;text-align:center;padding:.55rem 1rem}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem var(--pad);border-bottom:1px solid var(--line)}
+.brand{font-family:var(--disp);font-weight:800;font-size:1.35rem;text-transform:uppercase}
+.call{background:var(--acc);color:var(--acc-ink);font-weight:600;text-decoration:none;padding:.7rem 1.1rem;border-radius:999px;white-space:nowrap;transition:transform .15s}
+.call:hover,.call:focus-visible{transform:translateY(-2px)}
+.hero{padding:clamp(3rem,9vw,7rem) var(--pad) clamp(2.5rem,6vw,5rem);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -55% 30%;height:120%;background:radial-gradient(closest-side,rgba(200,240,74,.16),transparent);pointer-events:none}
+.kicker{color:var(--acc);font-weight:600;font-size:.9rem;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:clamp(3rem,9.5vw,6.8rem);font-weight:800;margin:.6rem 0 1.2rem;max-width:11ch}
+h1 em{font-style:normal;background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{max-width:46ch;color:var(--mute);font-size:1.1rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem;align-items:center}
+.ghost{border:1px solid var(--line);padding:.7rem 1.1rem;border-radius:999px;text-decoration:none;font-weight:500}
+.ghost:hover{border-color:var(--acc)}
+.proof{display:flex;flex-wrap:wrap;gap:2.5rem;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.proof b{display:block;font-family:var(--disp);font-size:2.4rem;line-height:1}
+.proof div>span{color:var(--mute);font-size:.85rem}
+section{padding:clamp(3rem,7vw,6rem) var(--pad)}
+h2{font-size:clamp(2.2rem,6vw,4.2rem);font-weight:800;margin-bottom:2rem}
+.ba{position:relative;max-width:980px;aspect-ratio:16/8;border-radius:18px;overflow:hidden;border:1px solid var(--line);--x:50%}
+.ba div{position:absolute;inset:0;display:grid;place-items:end start;padding:1.2rem;font-family:var(--disp);font-size:1.4rem;text-transform:uppercase}
+.before{background:repeating-linear-gradient(115deg,#3a3630 0 14px,#2f2c27 14px 30px),#35312c;filter:saturate(.5)}
+.after{background:linear-gradient(115deg,#0e1614 0,#1d2c27 38%,#dfe9e4 49%,#1d2c27 56%,#0b100f 100%);clip-path:inset(0 0 0 var(--x));place-items:end end!important}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba i{position:absolute;top:0;bottom:0;left:var(--x);width:3px;background:var(--acc);pointer-events:none}
+.note{color:var(--mute);font-size:.85rem;margin-top:.8rem}
+.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.pack{background:var(--panel);padding:2rem 1.6rem;display:flex;flex-direction:column;gap:.9rem}
+.pack.top{background:#18231f;box-shadow:inset 0 3px 0 var(--acc)}
+.pack h3{font-size:1.9rem}
+.price{font-family:var(--disp);font-size:3.2rem;font-weight:800;line-height:1}
+.price small{font-size:1rem;color:var(--mute);font-family:var(--body);font-weight:400}
+.pack ul{list-style:none;padding:0;color:var(--mute);font-size:.95rem;display:grid;gap:.4rem;flex:1}
+.pack li::before{content:"— ";color:var(--acc)}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:3rem;align-items:start}
+.quotes{display:grid;gap:1.4rem}
+blockquote{border-left:3px solid var(--acc);padding-left:1.1rem;font-size:1.05rem}
+blockquote cite{display:block;color:var(--mute);font-size:.85rem;font-style:normal;margin-top:.4rem}
+form{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:1.6rem;display:grid;gap:.9rem}
+label{font-size:.85rem;color:var(--mute);display:grid;gap:.35rem}
+input,select{background:var(--ink);border:1px solid var(--line);color:var(--text);padding:.8rem;border-radius:10px;font:inherit}
+input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
+button{background:var(--acc);color:var(--acc-ink);border:0;font:600 1rem var(--body);padding:.95rem;border-radius:999px;cursor:pointer}
+#ok{color:var(--acc);font-weight:600;min-height:1.4em}
+footer{padding:2rem var(--pad);border-top:1px solid var(--line);color:var(--mute);font-size:.85rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--panel);border-top:1px solid var(--line)}
+.bar a{flex:1;text-align:center;padding:1rem;text-decoration:none;font-weight:600}
+.bar a:first-child{background:var(--acc);color:var(--acc-ink)}
+@media (min-width:760px){.bar{display:none}body{padding-bottom:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.call{transition:none}}
+</style>
+</head>
+<body>
+<div class="preview" id="preview">Preview site built for <span data-n>your business</span>. Sample prices, photos and reviews — yours go here.</div>
+<header>
+  <div class="brand" data-n>Your Detailing</div>
+  <a class="call" data-tel href="#book">Call <span data-p>now</span></a>
+</header>
+<main>
+<section class="hero" aria-labelledby="h">
+  <p class="kicker">Mobile detailing · <span data-c>Your city</span></p>
+  <h1 id="h">We come to you. It leaves <em>like new.</em></h1>
+  <p class="lede">We bring water, power and pro-grade products to your driveway or office. Book in under a minute.</p>
+  <div class="cta-row">
+    <a class="call" href="#book">Book a detail</a>
+    <a class="ghost" href="#packages">See packages</a>
+  </div>
+  <div class="proof">
+    <div><b><span data-r>5.0</span> ★</b><span>Google rating</span></div>
+    <div><b>100%</b><span>Mobile — we come to you</span></div>
+    <div><b>Same week</b><span>Appointments available</span></div>
+  </div>
+</section>
+<section aria-labelledby="w">
+  <h2 id="w">Drag to see the difference</h2>
+  <div class="ba" id="ba">
+    <div class="before">Before</div><div class="after">After</div><i></i>
+    <input type="range" min="0" max="100" value="50" aria-label="Before and after slider">
+  </div>
+  <p class="note">Your real before/after photos go here.</p>
+</section>
+<section id="packages" aria-labelledby="p">
+  <h2 id="p">Packages</h2>
+  <div class="packs">
+    <article class="pack"><h3>Express</h3><p class="price">$89<small> / sedan</small></p><ul><li>Hand wash and dry</li><li>Wheels and tires</li><li>Interior vacuum</li><li>Windows inside and out</li></ul><a class="ghost" href="#book">Book Express</a></article>
+    <article class="pack top"><h3>Full Detail</h3><p class="price">$189<small> / sedan</small></p><ul><li>Everything in Express</li><li>Seats and carpets shampooed</li><li>Leather cleaned and conditioned</li><li>Paint sealant, 3-month protection</li></ul><a class="call" href="#book">Book Full Detail</a></article>
+    <article class="pack"><h3>Ceramic</h3><p class="price">$549<small> / from</small></p><ul><li>Paint decontamination</li><li>One-step polish</li><li>Ceramic coating, 2+ years</li><li>Wheels and glass coated</li></ul><a class="ghost" href="#book">Get a quote</a></article>
+  </div>
+</section>
+<section class="split" id="book" aria-labelledby="b">
+  <div>
+    <h2 id="b">Book in a minute</h2>
+    <div class="quotes">
+      <blockquote>Showed up on time and my truck looks better than the day I bought it.<cite>Sample review — your Google reviews show here</cite></blockquote>
+      <blockquote>Booked online at lunch, car was done before I left work.<cite>Sample review</cite></blockquote>
+    </div>
+  </div>
+  <form id="f">
+    <label>Name<input required autocomplete="name"></label>
+    <label>Phone<input required type="tel" autocomplete="tel"></label>
+    <label>Package<select><option>Express</option><option>Full Detail</option><option>Ceramic</option></select></label>
+    <label>Preferred day<input type="date"></label>
+    <button>Request appointment</button>
+    <p id="ok" role="status"></p>
+  </form>
+</section>
+</main>
+<footer><span><span data-n>Your Detailing</span> · Serving <span data-c>your area</span></span><span data-p></span></footer>
+<nav class="bar" aria-label="Quick actions"><a data-tel href="#book">Call</a><a href="#book">Book online</a></nav>
+<script>
+const q=new URLSearchParams(location.search), clean=s=>(s||'').replace(/[<>]/g,'').slice(0,80);
+const n=clean(q.get('n')), c=clean(q.get('c')), p=clean(q.get('p')), r=clean(q.get('r'));
+const set=(k,v)=>v&&document.querySelectorAll('[data-'+k+']').forEach(e=>e.textContent=v);
+set('n',n); set('c',c); set('p',p); set('r',r);
+if(n) document.title=n+(c?' — Mobile Detailing in '+c:'');
+if(p) document.querySelectorAll('[data-tel]').forEach(a=>a.href='tel:'+p.replace(/[^\d+]/g,''));
+if(!n) document.getElementById('preview').textContent='Demo site — sample prices, photos and reviews.';
+const ba=document.getElementById('ba'); ba.querySelector('input').addEventListener('input',e=>ba.style.setProperty('--x',e.target.value+'%'));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').textContent='Demo only — on the live site this texts you the booking instantly.';});
+</script>
+</body>
+</html>
